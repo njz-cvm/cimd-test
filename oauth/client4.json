@@ -1,0 +1,12 @@
+{
+  "client_id": "https://njz-cvm.github.io/cimd-test/oauth/client4.json",
+  "client_name": "CIMD LAN https test",
+  "redirect_uris": [
+    "http://127.0.0.1/callback",
+    "https://192.168.1.50/callback",
+    "https://10.0.0.5/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
